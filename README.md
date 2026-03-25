@@ -110,7 +110,7 @@ Press **Enter (⏎)** to exit the application.
 
 ## 👩‍💻 Author
 
-Sanvi Agarwal
+Shanvi Agarwal
 
 ---
 
